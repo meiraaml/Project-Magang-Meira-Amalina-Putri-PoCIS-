@@ -1,0 +1,74 @@
+.myaccountContainer {
+  font-family: Arial, sans-serif;
+  max-width: 400px;
+  margin: auto;
+  background: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.myaccountHeader {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 50px; /* tinggi header */
+}
+
+.myaccountHeader h2 {
+  margin: 0;
+  color: #004c78;
+  font-size: 22px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.backBtn {
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.myaccountMenu {
+  flex: 1;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-left: 0;
+  font-size: 18px;
+  display: inline-block;
+  color: #333;
+}
+
+.menuItem span {
+  flex: 1;
+  margin-left: 10px;
+}
+
+.logout {
+  color: red;
+}
+
+.menuItem:hover {
+  background: #f9f9f9;
+}
+
+.myaccountFooter {
+  padding: 10px;
+  text-align: right;
+  font-size: 12px;
+  color: #777;
+}

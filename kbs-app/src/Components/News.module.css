@@ -1,0 +1,107 @@
+.page {
+  width: 100%;
+  height: 100vh; /* Full layar */
+  display: flex;
+  flex-direction: column;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+  position: relative; /* Penting untuk absolute positioning anaknya */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  width: 26px;
+  height: auto;
+}
+
+.headerTitle {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #0b3c6f;
+}
+
+.profileButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.profileIcon {
+  font-size: 25px;
+  color: #00346A;
+}
+
+/* SECTION TITLE */
+.sectionTitle {
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 10px 15px;
+  margin: 0;
+}
+
+/* NEWS LIST */
+.newsList {
+  padding: 0 15px;
+  overflow-y: auto; /* Scroll kalau item banyak */
+  flex: 1; /* isi sisa layar */
+}
+
+.newsItem {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.imagePlaceholder {
+  width: 60px;
+  height: 60px;
+  background-color: #ccc;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.newsContent {
+  margin-left: 10px;
+}
+
+.newsTitle {
+  font-size: 0.85rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.newsDate {
+  font-size: 0.7rem;
+  color: gray;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .logoK {
+    width: 22px;
+  }
+  .headerTitle {
+    font-size: 1rem;
+  }
+  .userIcon {
+    font-size: 22px;
+  }
+}

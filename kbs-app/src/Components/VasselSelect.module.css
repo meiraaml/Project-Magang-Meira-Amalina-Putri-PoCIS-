@@ -1,0 +1,102 @@
+.container {
+  max-width: 450px;
+  margin: auto;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.backIcon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.vesselCard {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, #0a6bff, #0f87ff);
+  color: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin: 12px 0;
+  gap: 12px;
+}
+
+.shipIcon {
+  font-size: 32px;
+}
+
+.vesselTitle {
+  font-size: 16px;
+  margin: 0;
+}
+
+.vesselSub {
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+.vesselInfo {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+.helperText {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.activityList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.activityCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.activityCard:hover {
+  background: #e9f2ff;
+  border-color: #007bff;
+}
+
+.activityIcon {
+  font-size: 26px;
+  color: #0a6bff;
+  margin-bottom: 6px;
+}
+
+.activityName {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.activityCode {
+  font-size: 11px;
+  color: #555;
+}

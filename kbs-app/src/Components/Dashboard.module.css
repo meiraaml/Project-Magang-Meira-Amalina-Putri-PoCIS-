@@ -1,0 +1,170 @@
+.container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* Header dengan gradient & lengkungan */
+.header {
+  position: relative;
+  height: 100px;
+  padding: 25px;
+  background: linear-gradient(90deg, #0066cc, #0099ff, #0066cc);
+  color: white;
+  overflow: hidden;
+}
+
+.header::after {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+}
+
+.headerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 50px;
+}
+
+.qrIcon {
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.welcome {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.welcome span {
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Menu Section */
+.menuSection {
+  padding: 15px;
+}
+
+.menuSection h3 {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.menuGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.menuItem {
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.iconCircle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin: 0 auto 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: white;
+}
+
+.blue {
+  background-color: #183FD126;
+}
+
+.yellow {
+  background-color: #D1931826;
+}
+
+.red {
+  background-color: #D1183E26;
+}
+
+.green {
+  background-color: #49824B26;
+}
+
+/* History Section */
+.historySection {
+  padding: 15px;
+  border-top: 10px solid #ECECEC;
+}
+
+.historySection h3 {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.historyItem {
+  margin-bottom: 15px;
+  padding: 8px;
+}
+
+.date {
+  font-size: 16px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 5px;
+}
+
+.activity {
+  display: flex;
+  align-items: center;
+  border-top: 2px solid #ECECEC;
+  padding: 12px 0; /* rapikan padding */
+  gap: 12px; /* jarak antar elemen */
+}
+
+.activityIcon {
+  background-color: #EBEBEB;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 22px; /* ikon lebih pas */
+  flex-shrink: 0;
+}
+
+.activityText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.activityText strong {
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+
+.activityText p {
+  font-size: 0.75rem;
+  color: #555;
+  margin: 0;
+}
+
+.code {
+  margin-left: auto;
+  font-size: 0.85rem;
+  color: #3C8108;
+  font-weight: bold;
+  white-space: nowrap; /* biar nggak pecah ke bawah */
+}

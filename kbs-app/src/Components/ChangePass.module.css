@@ -1,0 +1,113 @@
+.changePassContainer {
+  min-height: 100vh;
+  padding: 20px;
+  background-color: white;
+  font-family: Arial, sans-serif;
+}
+
+.changePassHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  margin-right: 8px;
+  color: #666;
+}
+
+.changePassTitle {
+  display: flex;
+  flex-direction: column;
+}
+
+.changePassTitle h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #004b87;
+}
+
+.changePassTitle small {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.changePassForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.changePassForm label {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.changePassForm input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.changePassForm input:focus {
+  border-color: #00a9e0;
+  box-shadow: 0 0 5px rgba(0,169,224,0.4);
+  outline: none;
+}
+
+.btnGroup {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btnCancel,
+.btnSave {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btnCancel {
+  background-color: #888;
+}
+
+.btnSave {
+  background-color: #00a9e0;
+}
+
+/* Mobile view */
+@media (max-width: 480px) {
+  .changePassContainer {
+    padding: 16px;
+  }
+  
+  .changePassTitle h2 {
+    font-size: 17px;
+  }
+  
+  .changePassForm label {
+    font-size: 13px;
+  }
+  
+  .btnCancel,
+  .btnSave {
+    padding: 9px;
+    font-size: 14px;
+  }
+}

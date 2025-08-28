@@ -1,0 +1,73 @@
+.edit-profile-container {
+  max-width: 400px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  border: 1px solid #dcdcdc;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.edit-form label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.edit-form input,
+.edit-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.edit-form textarea {
+  resize: none;
+  height: 50px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-cancel {
+  background: #888;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-save {
+  background: #00a9f4;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-cancel:hover {
+  background: #666;
+}
+
+.btn-save:hover {
+  background: #0089c9;
+}

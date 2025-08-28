@@ -1,0 +1,126 @@
+.container {
+  font-family: Arial, sans-serif;
+  padding: 15px;
+  background: #fff;
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.backIcon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.header h2 {
+  font-size: 18px;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* Ship Card */
+.shipCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white;
+  margin-bottom: 20px;
+}
+
+.shipIcon {
+  font-size: 32px;
+}
+
+.shipCard h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.shipCard p {
+  margin: 2px 0;
+  font-size: 13px;
+}
+
+.shipCard span {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.divider {
+  border: none;
+  height: 5px;
+  width: 100%;
+  background: #ECECECF4;
+  margin: 20px -20px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+
+/* Activity Section */
+.activitySection {
+  margin-top: 10px;
+}
+
+.activitySection h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.activitySection p {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Activity List */
+.activityList {
+  display: flex;
+  gap: 20px;
+}
+
+.activityCard {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.activityCard:hover {
+  background: #f0f8ff;
+}
+
+.icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+/* Warna Ikon */
+.berthing {
+  color: #007bff;
+}
+
+.shifting {
+  color: #f5a623;
+}
+
+.unberthing {
+  color: #e74c3c;
+}
+
+.activityCard span {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+}

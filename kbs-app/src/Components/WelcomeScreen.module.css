@@ -1,0 +1,111 @@
+.welcomeContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.imageSection {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+}
+
+.backgroundImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 4s ease;
+}
+
+.imageSection:hover .backgroundImage {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.textSection {
+  position: absolute;
+  bottom: 80px;
+  left: 20px;
+  color: white;
+  animation: fadeInUp 1s ease-in-out;
+  z-index: 2;
+}
+
+.subtitle {
+  color: white;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+.dots span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  background: white;
+  border-radius: 50%;
+  opacity: 1;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.dots span.active {
+  opacity: 0.4;
+}
+
+.bottomSection {
+  background: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.loginBtn {
+  background: #00aaff;
+  border: none;
+  padding: 12px 50px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.loginBtn:hover {
+  background: #008ecc;
+}
+
+.footerText {
+  font-size: 0.8rem;
+  margin-top: 10px;
+  color: #555;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

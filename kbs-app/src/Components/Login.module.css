@@ -1,0 +1,158 @@
+:global(body) {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.loginContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.loginBox {
+  width: 320px;
+  text-align: center;
+}
+
+.logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.title {
+  font-size: 74px;
+  font-weight: 700;
+  color: #00346A;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #00346A;
+  margin-bottom: 30px;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.inputGroup {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.nama {
+  color: black;
+  position: absolute;
+  font-size: 13px;
+  padding: 2px 3px;
+  top: -35px;
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 10px 38px 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-90%);
+  color: #888;
+  font-size: 1.1rem;
+  pointer-events: none;
+}
+
+.forgot {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.forgotLink {
+  background: none;
+  border: none;
+  color: #007BFF;
+  font-size: 12px;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.forgotLink:hover {
+  text-decoration: underline;
+}
+
+.loginBtn {
+  width: 100%;
+  background: #00BFFF;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.loginBtn:hover {
+  background: #009acd;
+}
+
+.footer {
+  font-size: 11px;
+  color: #777;
+  margin-top: 30px;
+}
+
+@media (max-width: 480px) {
+  .loginBox {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .logo {
+    width: 120px;
+    margin-bottom: 5px;
+  }
+
+  .title {
+    font-size: 76px;
+    font-weight: 700;
+    color: #00346A;
+    margin: 0;
+  }
+
+  .subtitle {
+    font-size: 12px;
+    color: #00346A;
+    margin-bottom: 30px;
+    line-height: 1.2;
+  }
+
+  .inputGroup input {
+    font-size: 0.85rem;
+    padding: 8px 34px 8px 10px;
+  }
+
+  .icon {
+    font-size: 1rem;
+  }
+
+  .forgotLink {
+    font-size: 11px;
+  }
+
+  .loginBtn {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .footer {
+    font-size: 10px;
+    margin-top: 70px;
+  }
+}

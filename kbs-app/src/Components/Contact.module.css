@@ -1,0 +1,67 @@
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+.backButton {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: gray;
+}
+
+.backButton:hover {
+  color: black;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 40px; /* Biar nggak ketimpa back arrow */
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.icon {
+  background-color: #00a4db;
+  color: white;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 1.2rem;
+  margin-right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contactItem p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.contactItem a {
+  color: #00a4db;
+  text-decoration: none;
+}
+
+.contactItem a:hover {
+  text-decoration: underline;
+}
+
+.map {
+  margin-top: 20px;
+}
